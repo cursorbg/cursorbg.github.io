@@ -6,7 +6,7 @@ author = "4s"
 draft = true
 description = "Разберете кои програми използват най-много интернет трафик в Windows 10 и 11. Проверка чрез Data usage и Task Manager и ограничаване на потреблението."
 tags = ["Windows 11", "Windows 10", "Интернет трафик", "Data usage", "Task Manager", "Мрежова активност", "Интернет настройки"]
-coverImg = "windows-11-network-data-usage-dashboard.png"
+coverImg = "windows-11-data-usage-overview.png"
 +++
 Интернет трафикът на компютъра може да се увеличава дори когато не изтегляме файлове. Облачни услуги, браузъри, актуализации и програми във фонов режим често обменят данни без нашата намеса.
 
