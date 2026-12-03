@@ -1,9 +1,9 @@
 +++
 title = "winget: инсталирайте и обновявайте програми в Windows с една команда"
 slug = "winget"
-date = "2026-11-29T10:37:00.000+02:00"
+date = "2026-11-29T18:37:00.000+02:00"
 author = "mos"
-draft = true
+draft = false
 description = "Какво е winget (Windows Package Manager), как да търсите, инсталирате, обновявате и премахвате програми с една команда и как да пренесете всичките си програми на нов компютър."
 tags = ["winget", "Windows 11", "Windows 10", "PowerShell", "Инсталиране на програми", "Обновяване", "Команден ред"]
 coverImg = "main.png"
