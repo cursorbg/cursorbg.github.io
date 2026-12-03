@@ -6,7 +6,7 @@ author = "4s"
 draft = true
 description = "Научете как да диктувате текст на български в Windows 11 чрез Win + H. Настройки на микрофона, избор на език и решения при проблеми с Voice typing."
 tags = ["Windows 11", "Voice typing", "Win + H", "Гласово въвеждане", "Диктовка", "Български език", "Полезни функции"]
-coverImg = "windows-11-voice-typing-in-bulgarian.png"
+coverImg = "glowing-voice-typing-laptop-workspace.png"
 +++
 Дългите съобщения и бележки невинаги е удобно да се пишат на клавиатурата. Windows 11 предлага алтернатива — можете да изговаряте думите, а компютърът да ги преобразува в текст.
 
