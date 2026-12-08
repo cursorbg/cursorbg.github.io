@@ -1,7 +1,7 @@
 +++
 title = "Черен екран с курсор след влизане в Windows – как да възстановим работния плот?"
 slug = "cheren-ekran-kursor-windows"
-date = "2026-12-08T16:17:00.000+02:00"
+date = "2026-12-09T16:17:00.000+02:00"
 author = "4s"
 draft = true
 description = "Черен екран с работещ курсор след влизане в Windows 10 или 11? Вижте как да възстановите работния плот чрез Task Manager и explorer.exe."
