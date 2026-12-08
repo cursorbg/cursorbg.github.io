@@ -23,7 +23,7 @@ Windows 10 и 11 разполагат с функцията **Dynamic Lock**, к
 
 Потвърдете заявката за сдвояване и на двете устройства, като проверите дали показаните кодове съвпадат.
 
-![](snimka1.png)
+![](snimka2.png)
 
 В Windows 10 същата настройка се намира в **Settings → Devices → Bluetooth & other devices**.
 
@@ -39,7 +39,7 @@ Windows 10 и 11 разполагат с функцията **Dynamic Lock**, к
 
 Активирайте функцията чрез наличния превключвател или отметката **Allow Windows to automatically lock your device when you're away**, според версията на Windows.
 
-![](snimka2.png)
+![](snimka1.png)
 
 Ако телефонът е сдвоен правилно, Windows може да го използва, за да установи кога се отдалечавате от компютъра.
 
