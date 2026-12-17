@@ -6,7 +6,7 @@ author = "4s"
 draft = true
 description = "Excel показва странни символи вместо кирилица? Вижте как да отворите CSV файл с правилната кодировка и да разделите данните по колони."
 tags = ["Excel", "CSV", "Кирилица", "UTF-8", "Windows-1251", "Кодировка", "Microsoft Excel"]
-coverImg = "excel-csv-encoding-fix_-cyrillic-text-corrected.png"
+coverImg = "excel-data-cleanup_-garbled-to-corrected.png"
 +++
 
 Отваряте CSV файл в Excel, но вместо нормален български текст виждате странни символи като „ÐŸÑ€Ð¾Ð´ÑƒÐºÑ‚“? Или всички данни се появяват в една колона?
