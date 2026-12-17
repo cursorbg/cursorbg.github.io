@@ -1,7 +1,7 @@
 +++
 title = "Windows не позволява да изтриете файл? Открийте коя програма го използва"
 slug = "windows-ne-pozvolyava-iztrivane-na-fail"
-date = "2026-12-19T19:40:00.000+02:00"
+date = "2026-12-20T17:40:00.000+02:00"
 author = "4s"
 draft = true
 description = "Не можете да изтриете файл в Windows, защото се използва от друга програма? Открийте кой процес го блокира чрез Resource Monitor и File Locksmith."
