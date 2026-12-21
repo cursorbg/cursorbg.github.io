@@ -1,7 +1,7 @@
 +++
 title = "DISM и sfc /scannow: как Windows поправя собствените си файлове"
 slug = "sfc-dism-popravka-windows"
-date = "2026-12-21T16:03:00.000+02:00"
+date = "2026-12-21T16:05:00.000+02:00"
 author = "mos"
 draft = false
 description = "Как да поправите повредени системни файлове в Windows 10 и 11 с DISM и sfc /scannow, защо DISM трябва да се пусне преди sfc и какво означават резултатите."
