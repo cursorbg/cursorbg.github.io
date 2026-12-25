@@ -1,9 +1,9 @@
 +++
-title = "Десният бутон на мишката реагира бавно в Windows? Ето как да решите проблема"
+title = "Контекстното меню в Windows се отваря бавно? Ето как да откриете причината"
 slug = "bavno-kontekstno-menyu-windows"
 date = "2026-12-24T14:05:00.000+02:00"
 author = "4s"
-draft = true
+draft = false
 description = "Контекстното меню в Windows се отваря бавно или забива? Разберете как да откриете причината и да премахнете проблемните разширения."
 tags = ["Windows 11", "Windows 10", "Контекстно меню", "File Explorer", "ShellExView", "Оптимизация", "Десен бутон"]
 coverImg = "fixing-slow-right-click-menus.png"
